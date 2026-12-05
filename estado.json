@@ -1,0 +1,14 @@
+{
+ "tasaEUR": 0.92584,
+ "XAU": {
+  "pico": 3795.149902,
+  "armado": true,
+  "limiteUsd": null
+ },
+ "BTC": {
+  "pico": 43767.64,
+  "armado": true,
+  "limiteUsd": null
+ },
+ "actualizado": "2026-12-05T11:47:55.356Z"
+}
